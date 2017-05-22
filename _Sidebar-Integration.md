@@ -1,5 +1,5 @@
 * [Home](https://github.com/pleinx/php-multilang-any/wiki)
 
 * Integration
-  * [SlimFramework V3](https://github.com/pleinx/php-multilang-any/wiki/Integration#anchors-in-markdown)
+  * [SlimFramework V3](https://github.com/pleinx/php-multilang-any/wiki/Integration#SlimFramework-v2+)
   * [CodeIgniter](https://github.com/pleinx/php-multilang-any/wiki)
