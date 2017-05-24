@@ -7,7 +7,7 @@ Add to your **dependencies.php**
 ```ini
     $container['translator'] = function ($c) {
         $settings = (new MultilangAny\Settings())
-            ->setIsProduction(false)
+            ->setIsProduction(true)
             ->setLanguageFilesPath(__DIR__ .'/../lang/');
 
         return new MultilangAny\TranslatorAPI($settings);
