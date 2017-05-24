@@ -28,7 +28,9 @@ RewriteRule ^$ https://yourwebsite.domain/en/ [L,R=301]
 RewriteCond %{HTTP:Accept-Language} ^de [NC]
 RewriteRule ^$ https://yourwebsite.domain/de/ [L,R=301]
 
-RewriteCond %{REQUEST_FILENAME} !-f
 # ?lang=$1 or your configured paramter in the Translator Config
 RewriteRule ^(en|de)/(.*)$  $2index.php?lang=$1 [L,QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [QSA,L]
 ```
