@@ -14,6 +14,8 @@ Add to your **dependencies.php**
     };
 ```
 
+
+# Htaccess
 Add to your **.htaccess**
 ```ini
 RewriteEngine On
